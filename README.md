@@ -1,6 +1,6 @@
 ### hi, i'm bit
 
-i make software i want to use. lately that's been a [music player for jellyfin](https://github.com/xorwyrm/aurelia), a [cross-platform system info tool](https://github.com/xorwyrm/draconisplusplus-monorepo), and whatever else catches my attention. i'm also getting into security research.
+i make software i want to use. lately that's been a [music player for jellyfin](https://github.com/xorwyrm/aurelia), a [cross-platform system info tool](https://github.com/xorwyrm/draconisplusplus-blood), and whatever else catches my attention. i'm also getting into security research.
 
 i made [DropConfirm](https://modrinth.com/mod/drop-confirm) because i was tired of accidentally dropping my stuff into lava. it's since passed **2.5 million downloads** across Modrinth and CurseForge.
 
